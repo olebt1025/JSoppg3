@@ -81,7 +81,7 @@ let averageAge = combinedAge / people.length;
 
 //Oppg2.
 
-function rollDice(times)
+function rollDice(times,)
 {
     //made to store the array once it has been filled
     let result = [];
@@ -98,26 +98,83 @@ function rollDice(times)
     
 }
 
-let diceRolls = rollDice(5);
+// let diceRolls = rollDice(5);
 
 // console.log(diceRolls);
 
+//kunne sikkert integrert sidene i funksjonen over men ble forvirret og skrev en ny en istedet.
+
+function rollDice(times, sides)
+{
+    const results = [];
+    for (let i = 0; i < times; i++)
+    {
+        const roll = Math.floor(Math.random() * 20) + 1;
+        results.push(roll);
+    }
+    return results;
+}
+
+// let diceRolls = (rollDice(6,20));
+
+// console.log(diceRolls);
+
+
+
 //oppg3
 
-let stupidWords = ["jAvAscRiPt", " iS ", "  hARd", "foR    ", "mE"]
+ const stupidWords = ["jAvAscRiPt", " iS ", "  hARd", "foR    ", "mE"]
 
-function cleanStringArr(stupidWords)
-{
-    //container for the cleaned up array
-    let cleanedWords = [];
-
-    for (const word of stupidWords)
-    {
-        let cleaned = word.trim().toLowerCase();
-        cleanedWords.push(cleaned);
-    }
-    return cleanedWords.join(" ");
+ function cleanString(strings)
+ {
+    const result = [];
+    for (const str of strings)
+        {
+            const cleaned = str.trim().toLowerCase();
+            result.push(cleaned);
+        }
+        return result;
 }
+//This logs out a cleaned up array
+//  console.log(cleanString(stupidWords));
+
+//this turns the cleaned array into a string.
+
+const cleanedUp = cleanString(stupidWords);
+
+const finalString = cleanedUp.join(" ");
+
+// console.log(finalString);
+
+//Oppg4
+
+//I did not understand this task. I understand im supposed to use the .replace() but not how.
+
+
+//oppg5
+
+
+
+
+
+
+
+
+
+    
+ 
+
+
+
+
+
+
+
+ 
+ 
+
+
+
 
 
 
